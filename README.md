@@ -8,7 +8,7 @@ WYSIWYG live preview, multi-tab editing, and every byte stays on your machine �
 
 ![Electron](https://img.shields.io/badge/Electron-33-47848F?logo=electron&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
-![Release](https://img.shields.io/github/v/release/xiao-fei-sea/mojian?label=release)
+![Release](https://img.shields.io/github/v/release/elowen-sea/mojian?label=release)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
 English | [中文](#中文)
@@ -19,7 +19,7 @@ English | [中文](#中文)
 
 ### Overview
 
-MoJian is a desktop Markdown editor that does one thing well: help you write locally and get out of the way. It ships as a signed-installable Windows app via [Releases](https://github.com/xiao-fei-sea/mojian/releases/latest), and everything — files, images, settings — stays on your disk.
+MoJian is a desktop Markdown editor that does one thing well: help you write locally and get out of the way. It ships as a signed-installable Windows app via [Releases](https://github.com/elowen-sea/mojian/releases/latest), and everything — files, images, settings — stays on your disk.
 
 ![MoJian icon](assets/极简%20Markdown%20编辑器图标.png)
 
@@ -57,7 +57,7 @@ npm start       # run directly
 
 For end users — no dev environment needed:
 
-1. Open the [Releases](https://github.com/xiao-fei-sea/mojian/releases/latest) page and download `MoJian-Setup-x.y.z.exe`
+1. Open the [Releases](https://github.com/elowen-sea/mojian/releases/latest) page and download `MoJian-Setup-x.y.z.exe`
 2. Run the installer and choose an install directory (customizable)
 3. A desktop shortcut is created on completion
 
@@ -169,7 +169,7 @@ Artwork (including the app icon) remains the property of its author and is subje
 
 面向普通用户，无需任何开发环境：
 
-1. 打开 [Releases](https://github.com/xiao-fei-sea/mojian/releases/latest) 页面，下载最新版的 `MoJian-Setup-x.y.z.exe`。
+1. 打开 [Releases](https://github.com/elowen-sea/mojian/releases/latest) 页面，下载最新版的 `MoJian-Setup-x.y.z.exe`。
 2. 双击运行安装程序，按向导选择安装目录（可自定义）并完成安装。
 3. 安装完成后会自动创建桌面快捷方式，双击即可使用。
 
